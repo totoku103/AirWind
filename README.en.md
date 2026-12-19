@@ -1,6 +1,6 @@
 # AirWind 1.0.10
 
-[Download for Windows x64](https://github.com/totoku103/AirWind-Public/releases/download/v1.0.10/AirWind-v1.0.10-windows-x64.zip) · [Release and SHA-256](https://github.com/totoku103/AirWind-Public/releases/tag/v1.0.10)
+[Download for Windows x64](https://github.com/totoku103/AirWind/releases/download/v1.0.10/AirWind-v1.0.10-windows-x64.zip) · [Release and SHA-256](https://github.com/totoku103/AirWind/releases/tag/v1.0.10)
 
 [한국어](README.md) · [Bilingual distribution guide](docs/DISTRIBUTION-README.txt) · [Change history](CHANGELOG.md)
 
