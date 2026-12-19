@@ -1,0 +1,15 @@
+AIRWIND-PACKAGE.json
+AirWind.exe
+LICENSE.txt
+README.txt
+THIRD_PARTY_NOTICES.txt
+third_party/ffmpeg/COPYING.GPLv3
+third_party/ffmpeg/NOTICE.md
+third_party/protocol-reference/LICENSE-AirSpan.txt
+third_party/protocol-reference/LICENSE-pyatv.md
+third_party/vdd/LICENSE
+third_party/vdd/NOTICE.md
+third_party/vdd/driver/VirtualDisplayDriver/MttVDD.dll
+third_party/vdd/driver/VirtualDisplayDriver/MttVDD.inf
+third_party/vdd/driver/VirtualDisplayDriver/mttvdd.cat
+third_party/vdd/driver/VirtualDisplayDriver/vdd_settings.xml

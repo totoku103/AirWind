@@ -1,0 +1,10 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+# SOURCES.json records SHA-256 over the upstream license bytes.
+third_party/rust-license-overrides/*/LICENSE* text eol=lf
+# Preserve the upstream driver payload byte for byte.
+third_party/vdd/driver/** -text -diff

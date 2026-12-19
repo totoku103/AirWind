@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<title>AirWind 표시 지연 측정</title>
+<style>
+body { background:#111; color:white; font-family:monospace; margin:4vw; }
+#clock { font-size:10vw; font-variant-numeric:tabular-nums; }
+#frame { font-size:5vw; }
+#marker { height:15vh; margin-top:4vh; }
+p { font:20px sans-serif; line-height:1.6; }
+</style>
+<div id="clock"></div><div id="frame"></div><div id="marker"></div>
+<p>이 창을 공유 중인 모니터로 옮기세요. PC와 TV를 같은 카메라로 촬영한 뒤,
+같은 촬영 프레임에서 두 화면의 시각 차이를 계산하세요. 최소 30개 표본을 비교하세요.
+카메라 노출·화면 주사 때문에 측정 오차가 생길 수 있습니다.</p>
+<script>
+let frame = 0;
+const clock = document.getElementById('clock');
+const counter = document.getElementById('frame');
+const marker = document.getElementById('marker');
+function tick() {
+  const now = new Date();
+  clock.textContent = now.toTimeString().slice(0,8) + '.' + String(now.getMilliseconds()).padStart(3,'0');
+  counter.textContent = 'FRAME ' + String(frame++).padStart(8,'0');
+  marker.style.background = Math.floor(now.getTime()/500)%2 ? '#fff' : '#257cff';
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+</script>
+</html>
